@@ -42,12 +42,18 @@ class LinearForce():
         self.impedance=Z
 
     def linear_force(self):
-        if(self.current==0 or self.frequency==0 or self.mass==0 or self.impedance==0):
-            return None
-        else:
             force=self.current*sqrt(self.frequency*self.mass*self.impedance)
             return force
-    
+"""
+class MagneticField():
+    def __init__(self, f, m, Z):
+        self.frequency=f
+        self.mass=m
+        self.impedance=Z
+
+    def mag_field(self):
+        magnetic_field=...
+"""        
 class Delta():
     #for a fast recall of differences in values
     def __init__(self, measure_0, measure):
