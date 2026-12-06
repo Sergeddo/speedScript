@@ -12,12 +12,12 @@ class Speed():
         self.mass=m
         self.impedance=Z
 
-    def nominal_speed(self):
+    def speed(self):
         if(self.frequency==0 or self.mass==0 or self.impedance==0):
             return None
         else:
-            nominal_s=self.voltage/sqrt(self.frequency*self.mass*self.impedance)
-            return nominal_s
+            nominal_speed=self.voltage/sqrt(self.frequency*self.mass*self.impedance)
+            return nominal_speed
         
 class Pulse():
     def __init__(self, V, f, I, Z):
@@ -26,23 +26,23 @@ class Pulse():
         self.moment_of_inertia_of_a_mass=I
         self.impedance=Z
 
-    def nominal_pulse(self):
+    def pulse(self):
         if(self.frequency==0 or self.self.moment_of_inertia_of_a_mass==0 or self.impedance==0):
             return None
         else:
-            nominal_p=self.voltage/sqrt(self.frequency*self.moment_of_inertia_of_a_mass*self.impedance)
-            return nominal_p
+            nominal_pulse=self.voltage/sqrt(self.frequency*self.moment_of_inertia_of_a_mass*self.impedance)
+            return nominal_pulse
 
-class LinearForce():
+class Force():
     def __init__(self, I, f, m, Z):
         self.current=I
         self.frequency=f
         self.mass=m
         self.impedance=Z
 
-    def linear_force(self):
-            force=self.current*sqrt(self.frequency*self.mass*self.impedance)
-            return force
+    def force(self):
+            nominal_force=self.current*sqrt(self.frequency*self.mass*self.impedance)
+            return nominal_force
 
 class MagneticVectorPotential():
     def __init__(self, f, m, Z):
