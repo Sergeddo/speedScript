@@ -66,7 +66,7 @@ class Delta():
             return delta
         else:
             return None
-
+"""
 class Divergence():
     #for dimension analysis, frequency is not present because it has no practical sense in divergence
     def __init__(self, s, V, f, m, Z):
@@ -108,3 +108,4 @@ class Divergence():
             pdw=-(2*self.tension**2)/(self.frequency*self.mass*self.speed**3)
             divergenceZ=pdV+pdm+pdf+pdw
             return divergenceZ
+"""
