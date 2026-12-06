@@ -44,16 +44,17 @@ class LinearForce():
     def linear_force(self):
             force=self.current*sqrt(self.frequency*self.mass*self.impedance)
             return force
-"""
-class MagneticField():
+
+class MagneticVectorPotential():
     def __init__(self, f, m, Z):
         self.frequency=f
         self.mass=m
         self.impedance=Z
 
-    def mag_field(self):
-        magnetic_field=...
-"""        
+    def magnetic_vector_potential(self):
+        magneticVectorPotential=sqrt(self.frequency*self.mass*self.impedance)
+        return magneticVectorPotential
+
 class Delta():
     #for a fast recall of differences in values
     def __init__(self, measure_0, measure):
