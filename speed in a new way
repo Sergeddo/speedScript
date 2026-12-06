@@ -41,19 +41,12 @@ class LinearForce():
         self.mass=m
         self.impedance=Z
 
-    def max_force(self):
+    def linear_force(self):
         if(self.current==0 or self.frequency==0 or self.mass==0 or self.impedance==0):
             return None
         else:
-            max_f=self.current*sqrt(self.frequency*self.mass*self.impedance)
-            return max_f
-
-    def nominal_force():
-        if(self.current==0 or self.frequency==0 or self.mass==0 or self.impedance==0):
-            return None
-        else:
-            nominal_f=self.current*sqrt(self.frequency*self.mass*self.impedance)
-            return nominal_f
+            force=self.current*sqrt(self.frequency*self.mass*self.impedance)
+            return force
     
 class Delta():
     #for a fast recall of differences in values
